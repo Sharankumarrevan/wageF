@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Manage Wage Minimum Wages</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<div>
+<h1>Manage Wage Minimum Wages</h1>
+<p>Manage Wage Minimum Wages</p>
+</div>
+
+<div class="header-actions">
+
+<button class="add-btn" id="addBtn">
+<span class="btn-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+<path d="M12 16V4"></path>
+<path d="M8 8l4-4 4 4"></path>
+<path d="M4 20h16"></path>
+</svg>
+</span>
+Add New Wages
+</button>
+
+</div>
+
+</div>
+
+<div class="divider"></div>
+
+<!-- SEARCH SECTION -->
+<div class="search-bar">
+
+<div class="search-container">
+
+<div class="dropdown-section">
+
+<span class="filter-icon">
+<svg viewBox="0 0 24 24">
+<path d="M4 5h16l-6 7v5l-4 2v-7L4 5Z"></path>
+</svg>
+</span>
+
+<select id="filterSelect">
+<option value="state">State</option>
+<option value="zone">Zone</option>
+<option value="skill">Skill</option>
+<option value="country">Country</option>
+</select>
+
+</div>
+
+<div class="search-section">
+
+<span class="search-icon">
+<svg viewBox="0 0 24 24">
+<circle cx="11" cy="11" r="7"></circle>
+<path d="m20 20-3.5-3.5"></path>
+</svg>
+</span>
+
+<input type="text" id="searchInput" placeholder="Search...">
+
+</div>
+
+</div>
+
+<button class="filter-btn" id="filterBtn">
+Filter
+</button>
+
+</div>
+
+<!-- TABLE -->
+<div class="table-card">
+
+<div class="table-wrap">
+
+<table class="employee-table">
+
+<thead>
+<tr>
+<th>SL.NO</th>
+<th>State</th>
+<th>Zone</th>
+<th>Effective From</th>
+<th>Skill</th>
+<th>Salary Heads Count</th>
+<th>Country</th>
+<th>Actions</th>
+</tr>
+</thead>
+
+<tbody id="tableBody"></tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

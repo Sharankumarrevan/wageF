@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Minimum Wage Configuration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Minimum Wage Configuration</h1>
+
+<div class="page-layout">
+
+<!-- LEFT SIDEBAR -->
+<div class="sidebar">
+
+<h3>Wage Management</h3>
+
+<ul>
+<li id="wageConfigBtn" class="active">Wage Configuration</li>
+<li id="salaryHeadBtn">Salary Heads</li>
+</ul>
+
+</div>
+
+
+<!-- RIGHT CONTENT -->
+<div class="content-area">
+
+<!-- ================= STEP 1 ================= -->
+<div id="wageConfigSection">
+    
+<div class="content-card">
+
+<div class="section-header">
+
+<h2>Minimum Wage Item</h2>
+<p>Define country, state, zone and skill level</p>
+
+</div>
+
+<div class="section-divider"></div>
+
+<div class="form-grid">
+
+<div class="form-group">
+<label>Country</label>
+<select id="country">
+<option>Select country</option>
+<option>India</option>
+<option>USA</option>
+<option>UK</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>State</label>
+<select id="state">
+<option>Select state</option>
+<option>MH</option>
+<option>KA</option>
+<option>TN</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Zone</label>
+<select id="zone">
+<option>Select zone</option>
+<option>North</option>
+<option>South</option>
+<option>East</option>
+<option>West</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Skill Level</label>
+<select id="skill">
+<option>Select skill level</option>
+<option>Skilled</option>
+<option>Semi Skilled</option>
+<option>Unskilled</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Effective From</label>
+<input type="date" id="effectiveFrom">
+</div>
+
+</div>
+
+</div>
+
+<!-- Continue button -->
+<div class="form-actions">
+<button id="continueBtn">Continue</button>
+</div>
+
+</div>
+
+
+<!-- ================= STEP 2 ================= -->
+<div id="salaryHeadSection">
+
+<div class="content-card">
+
+<div class="section-header">
+
+<h2>Salary Heads</h2>
+<p>Define salary heads and amounts</p>
+
+</div>
+<div class="section-divider"></div>
+
+
+<div class="salary-grid">
+
+<div class="form-group">
+<label>Salary Head Code</label>
+<input id="salaryCode" placeholder="Enter salary head code">
+</div>
+
+<div class="form-group">
+<label>Salary Head Name</label>
+<input id="salaryName" placeholder="Enter salary head name">
+</div>
+
+<div class="form-group">
+<label>Amount</label>
+<input id="salaryCount" type="number" placeholder="Enter amount">
+</div>
+
+</div>
+
+</div>
+
+<!-- Back + Save -->
+<div class="form-actions between">
+<button id="backBtn">Back</button>
+<button id="saveBtn">Save</button>
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+<script src="wage-form.js"></script>
+
+</body>
+</html>
